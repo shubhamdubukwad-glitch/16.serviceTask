@@ -1,0 +1,12 @@
+<ul class="list-group">
+   <li *ngFor="let post of postArr" class="list-group-item d-flex justify-content-between">
+      <strong>
+           {{post.title}}
+      </strong>
+
+      <div>
+        <button class="btn btn-primary btn-sm">edit</button>
+          <button (click)="ondeletePost(post.id)" class="btn btn-danger btn-sm ml-2">delete</button>
+      </div>
+   </li>
+</ul>
